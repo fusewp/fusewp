@@ -2,7 +2,7 @@
 Tags: user sync, user roles, automation, mailchimp, constant contact, campaign monitor, memberpress, woocommerce memberships, activecampaign, WooCommerce Subscriptions
 Requires at least: 6.9
 Requires PHP: 8.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.1.27.2
 License: GPL-2.0+
 
