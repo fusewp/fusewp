@@ -3,7 +3,7 @@ Tags: user sync, user roles, automation, mailchimp, constant contact, campaign m
 Requires at least: 6.9
 Requires PHP: 8.0
 Tested up to: 7.1
-Stable tag: 2.1.27.1
+Stable tag: 2.1.27.2
 License: GPL-2.0+
 
 Sync WordPress users with your email marketing software
@@ -17,6 +17,32 @@ Sync WordPress users with your email marketing software
 Please visit the [plugin page](https://fusewp.com/) with any questions.
 
 == Changelog ==
+
+= 2.1.27.2 =
+* Added more datacenters support to Zoho.
+* Improvements: Integration connection checks and safer bulk sync 
+* Fixed: Stop Kit sync from re-sending confirmation emails to unsubscribed contacts
+* Security: Connecting or disconnecting an integration, and clearing its cache, now requires the Manage Options capability.
+* Security: Licence activation, deactivation and key changes, and the Constant Contact Custom App disconnect, now require the Manage Options capability.
+* Security: Mailchimp data center, Zoho Campaigns location and Zoho CRM API domain are now validated so requests and tokens can't be sent to another host.
+* Security: On multisite, Sendy and ActiveCampaign API URLs can no longer point at internal addresses.
+* Security: Email addresses are now URL-encoded when sent to a provider, and contact lookups only use a contact whose email matches exactly.
+* Security: Opt-in consent is now tied to the email address it was given for.
+* Security: A logged-in user's opt-in consent no longer covers a different address typed into a form.
+* Security: A checkout opt-in tick only counts once the order, donation or booking is paid.
+* Security: The newsletter opt-in privacy export only lists the requester's own address.
+* Security: Groundhogg no longer moves unsubscribed, spam, bounced or blocked contacts back to subscribed.
+* Security: Mailchimp with "Sync Double Optin" on no longer skips the confirmation of a pending subscriber.
+* Security: Google Sheets values that start like a formula (=, +, -, @) are stored as text, and spreadsheet IDs are URL-encoded.
+* Security: Salesforce pagination only follows relative URLs, so the access token is never sent to another host.
+* Security: Escaped the API key and secret fields, list names, destination labels, client names and account names shown in the admin.
+* Security: Update replies from the licence server can no longer create PHP objects, and the licence renew link is escaped.
+* Fixed: A customer's other, still unpaid order no longer removes them from their Completed list.
+* Fixed: GiveWP donor fields (company, donation count, total donated) are now read from the donation's own donor.
+* Fixed: A fatal error when opening a Salesforce, Google Sheets or Constant Contact connect link before saving the app credentials.
+* Fixed: Integration settings forms printed their security nonce twice.
+* Fixed: A fatal error on the Campaign Monitor settings page when the API returned an unexpected reply.
+* Thanks to Nathan Cross (CyberBadger) for responsibly disclosing these issues.
 
 = 2.1.27.1 =
 * Updated Salesforce API to version 68.0
